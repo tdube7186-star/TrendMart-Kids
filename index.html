@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendMart Kids | Premium Kids Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-transition">
+  <header class="header">
+    <div class="topbar container">
+      <a class="brand" href="index.html">TrendMart <span>Kids</span></a>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search for kids fashion, toys, shoes and more">
+        <button id="searchBtn" aria-label="Search">Search</button>
+      </div>
+      <div class="top-actions">
+        <button id="loginBtn" class="btn btn-light">Login / Sign up</button>
+        <button class="icon-btn" title="Wishlist" aria-label="Wishlist">❤ <span id="wishlistCount">0</span></button>
+        <a class="icon-btn" title="Cart" aria-label="Cart" href="cart.html">🛒 <span id="cartCount">0</span></a>
+      </div>
+    </div>
+    <nav class="category-nav">
+      <div class="container categories">
+        <a class="category-link active" href="#products" data-filter="all">All</a>
+        <a class="category-link" href="#products" data-filter="baby-clothes">Baby Clothes</a>
+        <a class="category-link" href="#products" data-filter="boys-wear">Boys Wear</a>
+        <a class="category-link" href="#products" data-filter="girls-wear">Girls Wear</a>
+        <a class="category-link" href="#products" data-filter="school-uniforms">School Uniforms</a>
+        <a class="category-link" href="#products" data-filter="shoes-sandals">Shoes &amp; Sandals</a>
+        <a class="category-link" href="#products" data-filter="jackets-sweaters">Jackets &amp; Sweaters</a>
+        <a class="category-link" href="#products" data-filter="toys-accessories">Toys &amp; Accessories</a>
+        <a class="category-link" href="#products" data-filter="new-arrivals">New Arrivals</a>
+        <a class="category-link" href="#products" data-filter="best-sellers">Best Sellers</a>
+        <a class="category-link" href="#products" data-filter="discounts-offers">Discounts / Offers</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <button class="slide-btn prev" aria-label="Previous slide">❮</button>
+      <div class="slides">
+        <article class="slide active">
+          <img src="https://images.unsplash.com/photo-1519238359922-989348752efb?auto=format&fit=crop&w=1400&q=80" alt="Seasonal kids collection">
+          <div class="overlay">
+            <p class="badge">Up to 70% Off</p>
+            <h1>Seasonal Collections</h1>
+            <p>Fresh fashion for every playful moment.</p>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=1400&q=80" alt="Festival sale for kids clothing">
+          <div class="overlay">
+            <p class="badge">Festival Sale Banner</p>
+            <h2>Colorful Festive Picks</h2>
+            <p>Celebrate in premium style and comfort.</p>
+          </div>
+        </article>
+      </div>
+      <button class="slide-btn next" aria-label="Next slide">❯</button>
+    </section>
+
+    <section id="offers" class="offer-strip container">
+      <p>Flash Deals: Use <strong>KIDS20</strong> for extra 20% off on your first order.</p>
+    </section>
+
+    <section id="products" class="products container">
+      <div class="section-head">
+        <h2 id="productsTitle">Best Sellers &amp; New Arrivals</h2>
+        <a href="product.html" class="view-all">View Product Page →</a>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="account-area container">
+      <article>
+        <h3>User Account</h3>
+        <p>Manage addresses, saved cards, and profile details securely.</p>
+      </article>
+      <article>
+        <h3>Order History</h3>
+        <p>Track current orders and quickly reorder your favorites.</p>
+      </article>
+      <article>
+        <h3>Wishlist</h3>
+        <p>Save loved items and receive instant price-drop alerts.</p>
+      </article>
+      <article>
+        <h3>Promo Codes</h3>
+        <p>Apply exciting codes at checkout for extra discounts.</p>
+      </article>
+    </section>
+
+  </main>
+
+  <button id="chatToggle" class="chat-toggle">💬 Support Chat</button>
+  <div id="chatBox" class="chat-box">
+    <h4>TrendMart Kids Support</h4>
+    <p>Hi! Need help with sizing, delivery, or returns?</p>
+    <input type="text" placeholder="Type your message...">
+    <button class="btn">Send</button>
+  </div>
+
+  <div id="loginModal" class="login-modal">
+    <div class="login-card">
+      <button id="closeLogin" class="close-login" aria-label="Close login">✕</button>
+      <h3>TrendMart Kids Account</h3>
+      <div class="auth-tabs">
+        <button id="openCreateTab" class="auth-tab active">Create Account</button>
+        <button id="openLoginTab" class="auth-tab">Login</button>
+      </div>
+
+      <div id="createAccountBox" class="auth-pane show">
+        <input id="createName" type="text" placeholder="Full name">
+        <input id="createPhone" type="text" placeholder="Mobile number">
+        <input id="createPassword" type="password" placeholder="Create password">
+        <button id="createAccountBtn" class="btn">Create Account</button>
+      </div>
+
+      <div id="loginBox" class="auth-pane">
+        <input id="loginPhone" type="text" placeholder="Mobile number">
+        <input id="loginPassword" type="password" placeholder="Password">
+        <button id="submitLogin" class="btn">Login Now</button>
+      </div>
+
+      <p id="loginMessage"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 TrendMart Kids. Premium kids fashion store.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

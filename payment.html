@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendMart Kids | Payment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-transition">
+  <header class="header">
+    <div class="topbar container">
+      <a class="brand" href="index.html">TrendMart <span>Kids</span></a>
+      <div class="search-wrap">
+        <input type="search" placeholder="Search for products">
+        <button aria-label="Search">Search</button>
+      </div>
+      <div class="top-actions">
+        <a href="checkout.html" class="btn btn-light">Back to Checkout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container payment-layout">
+    <section class="payment-card">
+      <h1>Select Payment Method</h1>
+      <form id="paymentForm">
+        <div class="payment-options">
+          <label><input type="radio" name="payment" value="Credit Card" checked> Credit Card</label>
+          <label><input type="radio" name="payment" value="Debit Card"> Debit Card</label>
+          <label><input type="radio" name="payment" value="UPI"> UPI</label>
+          <label><input type="radio" name="payment" value="Google Pay"> Google Pay</label>
+          <label><input type="radio" name="payment" value="PhonePe"> PhonePe</label>
+          <label><input type="radio" name="payment" value="Paytm"> Paytm</label>
+          <label><input type="radio" name="payment" value="Net Banking"> Net Banking</label>
+          <label><input type="radio" name="payment" value="Cash on Delivery"> Cash on Delivery</label>
+        </div>
+
+        <div id="cardDetails" class="payment-fields">
+          <h2>Enter Card Details</h2>
+          <label for="cardNumber">Card Number</label>
+          <input id="cardNumber" type="text" maxlength="19" placeholder="1234 5678 9012 3456">
+
+          <label for="cardName">Name on Card</label>
+          <input id="cardName" type="text" placeholder="Enter card holder name">
+
+          <div class="inline-fields">
+            <div>
+              <label for="cardExpiry">Expiry</label>
+              <input id="cardExpiry" type="text" maxlength="5" placeholder="MM/YY">
+            </div>
+            <div>
+              <label for="cardCvv">CVV</label>
+              <input id="cardCvv" type="password" maxlength="3" placeholder="123">
+            </div>
+          </div>
+        </div>
+
+        <p id="paymentMessage" class="payment-message" aria-live="polite"></p>
+        <button type="submit" class="btn checkout-btn">Pay Now</button>
+      </form>
+
+      <div id="successCelebration" class="success-celebration" aria-live="polite">
+        <div class="stars">★ ✨ ★ ✨ ★</div>
+        <h2>Congratulations!</h2>
+        <p>Your payment is successful and your TrendMart Kids order is confirmed.</p>
+        <p class="celebrate-line">🎉 🌟 Happy Shopping! 🌟 🎉</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

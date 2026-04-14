@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendMart Kids | Product Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="product-page page-transition">
+  <header class="header">
+    <div class="topbar container">
+      <a class="brand" href="index.html">TrendMart <span>Kids</span></a>
+      <div class="search-wrap">
+        <input type="search" placeholder="Search for products">
+        <button aria-label="Search">Search</button>
+      </div>
+      <div class="top-actions">
+        <a href="index.html" class="btn btn-light">Back to Home</a>
+        <a class="icon-btn" title="Cart" aria-label="Cart" href="cart.html">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container detail-layout">
+    <section class="gallery">
+      <img id="mainImage" class="main-image" src="https://images.unsplash.com/photo-1519238359922-989348752efb?auto=format&fit=crop&w=900&q=80" alt="Premium kids jacket">
+      <div class="thumbs">
+        <img class="thumb active" src="https://images.unsplash.com/photo-1519238359922-989348752efb?auto=format&fit=crop&w=300&q=80" alt="Thumbnail 1">
+        <img class="thumb" src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=300&q=80" alt="Thumbnail 2">
+        <img class="thumb" src="https://images.unsplash.com/photo-1514090458221-65bb69cf63e6?auto=format&fit=crop&w=300&q=80" alt="Thumbnail 3">
+      </div>
+    </section>
+
+    <section class="detail-card">
+      <h1>Little Star Premium Jacket Set</h1>
+      <p class="rating">★★★★☆ 4.4 | 2,187 Ratings</p>
+      <p class="pricing"><span class="old">₹2499</span> <span class="new">₹1499</span> <span class="off">40% Off</span></p>
+
+      <div class="option-block">
+        <h3>Select Size</h3>
+        <div class="chips">
+          <button class="chip">2-3Y</button>
+          <button class="chip active">4-5Y</button>
+          <button class="chip">6-7Y</button>
+          <button class="chip">8-9Y</button>
+        </div>
+      </div>
+
+      <div class="option-block">
+        <h3>Select Color</h3>
+        <div class="color-swatches">
+          <button class="swatch active" style="background:#3757ff;" aria-label="Blue"></button>
+          <button class="swatch" style="background:#ff5f7a;" aria-label="Pink"></button>
+          <button class="swatch" style="background:#f7c547;" aria-label="Yellow"></button>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button class="btn add-cart">Add to Cart</button>
+        <a class="btn btn-buy" href="checkout.html">Buy Now</a>
+      </div>
+
+      <div class="meta">
+        <p><strong>Delivery by:</strong> <span id="deliveryDate"></span></p>
+        <p><strong>Return Policy:</strong> 10-day easy return and replacement.</p>
+      </div>
+
+      <div class="product-info">
+        <h3>Product Details</h3>
+        <ul>
+          <li>Soft cotton blend with breathable inner lining</li>
+          <li>Perfect for school events, outings, and festive occasions</li>
+          <li>Machine wash friendly and color-fast fabric</li>
+          <li>Includes matching inner tee and stylish jacket</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <section class="reviews container">
+    <h2>Reviews & Ratings</h2>
+    <article>
+      <p><strong>Priya M.</strong> ★★★★★</p>
+      <p>Excellent quality and perfect fit. Delivery was very fast!</p>
+    </article>
+    <article>
+      <p><strong>Arjun K.</strong> ★★★★☆</p>
+      <p>Nice material and colors, looks exactly like the images.</p>
+    </article>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

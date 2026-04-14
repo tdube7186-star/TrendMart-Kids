@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendMart Kids | Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-transition">
+  <header class="header">
+    <div class="topbar container">
+      <a class="brand" href="index.html">TrendMart <span>Kids</span></a>
+      <div class="search-wrap">
+        <input type="search" placeholder="Search for products">
+        <button aria-label="Search">Search</button>
+      </div>
+      <div class="top-actions">
+        <a href="index.html" class="btn btn-light">Continue Shopping</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container cart-layout">
+    <section class="cart-summary">
+      <h2>Shopping Cart</h2>
+
+      <div class="cart-item" data-price="499">
+        <div>
+          <p class="item-name">Kids T-Shirt</p>
+          <p class="qty">Price: ₹499</p>
+        </div>
+        <div class="qty-controls">
+          <button class="qty-btn minus">-</button>
+          <span class="qty-value">1</span>
+          <button class="qty-btn plus">+</button>
+        </div>
+      </div>
+
+      <div class="cart-item" data-price="899">
+        <div>
+          <p class="item-name">Shoes</p>
+          <p class="qty">Price: ₹899</p>
+        </div>
+        <div class="qty-controls">
+          <button class="qty-btn minus">-</button>
+          <span class="qty-value">1</span>
+          <button class="qty-btn plus">+</button>
+        </div>
+      </div>
+
+      <div class="cart-total">
+        <p>Total Amount:</p>
+        <p id="cartGrandTotal">₹1398</p>
+      </div>
+
+      <a class="btn checkout-btn" href="checkout.html">Proceed to Checkout</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

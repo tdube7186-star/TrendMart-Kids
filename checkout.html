@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrendMart Kids | Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-transition">
+  <header class="header">
+    <div class="topbar container">
+      <a class="brand" href="index.html">TrendMart <span>Kids</span></a>
+      <div class="search-wrap">
+        <input type="search" placeholder="Search for products">
+        <button aria-label="Search">Search</button>
+      </div>
+      <div class="top-actions">
+        <a href="cart.html" class="btn btn-light">Back to Cart</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container checkout-layout">
+    <section class="checkout-card">
+      <h2>Delivery Address</h2>
+      <label for="nameInput">Name:</label>
+      <input id="nameInput" type="text" placeholder="Enter full name">
+
+      <label for="phoneInput">Phone:</label>
+      <input id="phoneInput" type="tel" placeholder="Enter mobile number">
+
+      <label for="addressInput">Address:</label>
+      <textarea id="addressInput" rows="4" placeholder="Enter full delivery address"></textarea>
+    </section>
+
+    <section class="checkout-card">
+      <h2>Mobile Number</h2>
+      <input type="tel" placeholder="+91 98765 43210">
+
+      <h2>Delivery Method</h2>
+      <div class="delivery-options">
+        <label><input type="radio" name="delivery" checked> Standard Delivery (3-5 days)</label>
+        <label><input type="radio" name="delivery"> Express Delivery (1-2 days)</label>
+      </div>
+    </section>
+
+    <section class="checkout-card summary-card">
+      <h2>Order Summary</h2>
+      <div class="summary-row">
+        <span>Kids T-Shirt</span>
+        <span>₹499</span>
+      </div>
+      <div class="summary-row">
+        <span>Shoes</span>
+        <span>₹899</span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total: ₹1398</span>
+      </div>
+      <a class="btn checkout-btn" href="payment.html">Continue to Payment</a>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
